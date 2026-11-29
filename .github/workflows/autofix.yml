@@ -16,4 +16,4 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Run autofix
-        uses: area44/workflows/autofix@f121338d570c823f468051b72923a61b174e9dd4 # main
+        uses: area44/workflows/autofix@be6ab000c7cf8885b1b7e1ec82dd4da5d851c7d1 # main
