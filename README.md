@@ -1,5 +1,7 @@
 # VN Invest
 
+> Dự án **VN Invest v1** hiện đã được lưu trữ. Phiên bản này không còn được bảo trì hoặc cập nhật mới.
+
 [![GitHub Pages](https://github.com/area44-labs/vn-invest/actions/workflows/pages.yml/badge.svg)](https://area44-labs.github.io/vn-invest/)
 [![Tests](https://github.com/area44-labs/vn-invest/actions/workflows/tests.yml/badge.svg)](https://github.com/area44-labs/vn-invest/actions/workflows/tests.yml)
 
